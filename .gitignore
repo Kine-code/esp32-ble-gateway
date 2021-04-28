@@ -32,5 +32,6 @@
 *.app
 
 .pio
-.vscode
 src/config.cpp
+config.bat
+node_modules
